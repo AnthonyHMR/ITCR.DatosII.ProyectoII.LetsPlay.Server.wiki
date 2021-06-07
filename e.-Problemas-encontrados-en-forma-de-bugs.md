@@ -1,1 +1,4 @@
-# bugs
+# Problemas encontrados en el _backtracking_ 
+Fue necesario invertir la posición de la matriz con respecto al tablero. Las canchas en la matriz están arriba y abajo, mientras que en el tablero del _client_ están de izquierda a derecha, esto porque en ocasiones el algoritmo leía la distancia más corta pero en la matriz que guarda el camino más corto se guardaban más bloques de los que indicaba esa distancia.
+## Juego del rompecabezas
+Esta parte del proyecto no fue completada. El diseño de la interfaz para el primer juego absorbió el tiempo que se le pudo dedicar a la creación de este juego, que además involucraba fragmentación de imágenes. Se intentó trabajar con la biblioteca OpenCV2 para el procesamiento de imágenes tras varios intentos de su instalación no fue posible lograr que funcionara. 
